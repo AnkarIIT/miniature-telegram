@@ -1,0 +1,3 @@
+{"name": "minigram", "version": "0.1.0"}
+{"scripts": {"start": "node server/index.js"}}
+{"license": "MIT"}
